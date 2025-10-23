@@ -671,7 +671,7 @@ class _PikaSubscription:
     reconnectable: bool
 
 
-class _PikaThread(threading.Thread):
+class _PikaThread():
     """
     Asynchronously handle a pika connection
 
