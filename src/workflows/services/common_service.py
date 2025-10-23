@@ -277,7 +277,7 @@ class CommonService:
         """
         thread_function = self.__command_queue_listener
 
-        class QueueListenerThread(threading.Thread):
+        class QueueListenerThread():
             def run(qltself):
                 thread_function()
 
